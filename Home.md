@@ -10,23 +10,23 @@
 _This game was made in 3 weeks for a Game Jam._
 
 **Features:**
--4 levels to explore
--Interesting switching mechanic
--Interactive door
--Moving platforms
--Jump pads
--Lasers
--Mirrors
--Switches
--And more!
+* 4 levels to explore
+* Interesting switching mechanic
+* Interactive door
+* Moving platforms
+* Jump pads
+* Lasers
+* Mirrors
+* Switches
+* And more!
 
 **Systems included:**
--Main Menu and Pause menu systems
--Save and Load system
--Checkpoint system
--Level linking system
--Adaptive music!
--All models and music included!
+* Main Menu and Pause menu systems
+* Save and Load system
+* Checkpoint system
+* Level linking system
+* Adaptive music!
+* All models and music included!
 
 **License / permissions:**
 
